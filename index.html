@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turf Tempo — Support</title>
+  <meta name="description" content="Support and help for Turf Tempo, the Growing Degree Day tracker for timing PGR applications." />
+  <style>
+    :root {
+      --green: #2f7d32;
+      --green-dark: #1f5a21;
+      --ink: #1c2a1d;
+      --muted: #5b6b5c;
+      --bg: #f6f8f4;
+      --card: #ffffff;
+      --border: #e2e8e0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 64px; }
+    header {
+      background: linear-gradient(160deg, var(--green) 0%, var(--green-dark) 100%);
+      color: #fff;
+      padding: 56px 20px 48px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 32px; letter-spacing: -0.5px; }
+    header p { margin: 0; opacity: 0.92; font-size: 17px; }
+    .badge {
+      display: inline-block; margin-bottom: 18px; padding: 6px 14px;
+      background: rgba(255,255,255,0.15); border-radius: 999px;
+      font-size: 13px; font-weight: 600; letter-spacing: 0.4px; text-transform: uppercase;
+    }
+    section { margin-top: 40px; }
+    h2 { font-size: 22px; margin: 0 0 16px; color: var(--green-dark); }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px 24px; margin-bottom: 16px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); }
+    a { color: var(--green); }
+    .contact a { font-weight: 600; }
+    footer {
+      margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 14px; text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Turf Tempo</div>
+    <h1>Support &amp; Help</h1>
+    <p>Precision PGR timing with Growing Degree Days</p>
+  </header>
+
+  <div class="wrap">
+    <section class="contact">
+      <h2>Contact us</h2>
+      <div class="card">
+        <h3>Email support</h3>
+        <p>Questions, bug reports, or feedback? Reach us at
+          <a href="mailto:turftempo@pm.me">turftempo@pm.me</a>.
+          We typically reply within a couple of business days.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Frequently asked questions</h2>
+
+      <div class="card">
+        <h3>How does Turf Tempo predict my next application date?</h3>
+        <p>It accumulates Growing Degree Days (GDD) day-by-day from your local
+          weather and the upcoming forecast, then estimates when you'll reach
+          your target GDD. It's an estimate based on forecast data — always
+          consider current field conditions.</p>
+      </div>
+
+      <div class="card">
+        <h3>Can I track more than one lawn?</h3>
+        <p>Yes — up to 50. Each lawn has its own location, turf type, and GDD
+          settings. Switch between them from the lawn card at the top of any
+          screen, or see them all on the All Lawns tab.</p>
+      </div>
+
+      <div class="card">
+        <h3>Why isn't my GDD updating?</h3>
+        <p>Make sure the lawn has a location set and your device has an internet
+          connection. Pull down on the Dashboard to refresh manually.</p>
+      </div>
+
+      <div class="card">
+        <h3>I applied PGR early — what should I do?</h3>
+        <p>Use "Reset GDD Tracking" so counting restarts from your application
+          date. Your application history is preserved.</p>
+      </div>
+
+      <div class="card">
+        <h3>Do you collect my data?</h3>
+        <p>Your lawns, applications, and history are stored on your device.
+          There's no account and no sign-in. Your location is used only while
+          you're using the app to fetch weather — never in the background. See
+          our <a href="privacy.html">Privacy Policy</a>.</p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Turf Tempo · <a href="mailto:turftempo@pm.me">turftempo@pm.me</a>
+    </footer>
+  </div>
+</body>
+</html>
