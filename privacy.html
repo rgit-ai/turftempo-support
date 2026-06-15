@@ -23,6 +23,7 @@
     .wrap { max-width: 720px; margin: 0 auto; padding: 8px 20px 64px; }
     .meta { color: var(--muted); font-style: italic; text-align: center; margin: 24px 0 8px; }
     h2 { color: var(--green-dark); font-size: 20px; margin: 32px 0 10px; }
+    h3 { color: var(--ink); font-size: 16px; margin: 18px 0 6px; }
     p, li { color: var(--ink); }
     a { color: var(--green); }
     .back { display: inline-block; margin-top: 8px; }
@@ -35,54 +36,84 @@
 <body>
   <header><h1>Privacy Policy</h1></header>
   <div class="wrap">
-    <p class="meta">Effective Date: January 23, 2025 · Last Updated: June 11, 2026</p>
+    <p class="meta">Effective Date: January 23, 2025 · Last Updated: June 14, 2026</p>
     <a class="back" href="index.html">&larr; Back to Support</a>
 
-    <h2>1. Introduction</h2>
-    <p>This Privacy Policy describes how Turf Tempo ("we," "our," or "us") collects,
-      uses, and protects your information when you use our mobile application (the "App").
-      We are committed to protecting your privacy and to transparency about our data practices.</p>
+    <h2>1. Overview</h2>
+    <p>Turf Tempo ("we," "our," or "us") helps you track Growing Degree Days (GDD) and time your
+      plant growth regulator (PGR) applications. This policy explains what the app collects, how it's
+      used, and the choices you have. Most of your data stays on your device; cloud backup is optional
+      and only used if you choose to set it up.</p>
 
     <h2>2. Information We Collect</h2>
-    <p><strong>Location Information.</strong> With your permission, we use your device's
-      location (GPS coordinates) or a location you enter manually (city, postal code,
-      address) to retrieve weather data for your area. Location is accessed only while you
-      are actively using the App — Turf Tempo does not track your location in the background.</p>
-    <p><strong>Weather &amp; Agricultural Data.</strong> Temperature data retrieved from a
-      third-party weather service for your location, the plant growth regulator (PGR)
-      applications you record, and your lawn names, turf types, and GDD settings.</p>
+    <h3>Location</h3>
+    <ul>
+      <li>Device location (GPS): collected only with your permission, and only while you are using the app — never in the background.</li>
+      <li>Manual location: any city, address, or postcode you enter.</li>
+      <li>Derived coordinates: the latitude and longitude resolved from your location, used to fetch weather.</li>
+    </ul>
+    <h3>Property &amp; Application Data</h3>
+    <ul>
+      <li>Property names, turf type, base temperature, and reapplication target.</li>
+      <li>PGR application records you log, including product, rate, date, and any notes.</li>
+      <li>Your display preferences (units, notifications, location setting).</li>
+    </ul>
+    <h3>Account Information (only with cloud backup)</h3>
+    <ul>
+      <li>Your email address, used to sign in via a one-time code if you enable cloud backup.</li>
+      <li>A snapshot of your property and application data, plus your device type (e.g. iOS/Android), stored with your backup.</li>
+    </ul>
 
     <h2>3. How We Use Your Information</h2>
     <ul>
-      <li>Calculate Growing Degree Days from your location's weather data</li>
-      <li>Track and manage PGR application schedules</li>
-      <li>Estimate your next application date from local weather forecast data</li>
-      <li>Send notifications about optimal application timing</li>
+      <li>Calculate Growing Degree Days from your location's weather data.</li>
+      <li>Track your PGR applications and estimate your next application date — computed on your device from weather forecast data.</li>
+      <li>Send on-device reminders about application timing (if notifications are enabled).</li>
+      <li>Back up and restore your data across devices, if you choose to use cloud backup.</li>
     </ul>
 
-    <h2>4. Information Sharing</h2>
-    <p>We share location coordinates only with our weather data provider to retrieve
-      forecasts for your area. We do not sell your information or share it with advertisers
-      or marketing companies.</p>
+    <h2>4. Cloud Backup &amp; Your Account</h2>
+    <p>Cloud backup is optional. If you add your email, we send a one-time sign-in code and store a copy
+      of your property and application data so you can restore it on a new device. We do not use your
+      email for marketing.</p>
+    <p>You stay in control: sign out at any time (your data remains on the device and backup pauses), or
+      permanently delete your account and all cloud data from within the app — see Section 6.</p>
 
-    <h2>5. Data Storage &amp; Security</h2>
-    <p>Your lawns, applications, and history are stored locally on your device. There is no
-      account and no sign-in. Weather data is temporarily cached to improve performance, and
-      all network requests use industry-standard encryption (HTTPS/TLS).</p>
-
-    <h2>6. Your Rights</h2>
+    <h2>5. Third-Party Services</h2>
+    <p>We share only what's needed for the app to function, and never with advertisers or data brokers:</p>
     <ul>
-      <li>Revoke location permission at any time in your device settings</li>
-      <li>View, edit, or delete your stored data within the App</li>
-      <li>Disable notifications in the App's settings</li>
-      <li>Clear all data through the App's settings</li>
+      <li><strong>MET Norway (api.met.no)</strong> — receives your coordinates to return weather and forecast data. Weather data is provided by MET Norway.</li>
+      <li><strong>Your device's built-in geocoder</strong> (Apple on iOS, Google on Android) — used on-device to turn a place name or address into coordinates.</li>
+      <li><strong>Supabase</strong> — hosts authentication and cloud backup; receives your email and backup data only if you enable backup.</li>
     </ul>
 
-    <h2>7. Contact</h2>
-    <p>Questions about this Privacy Policy? Email
+    <h2>6. Your Rights &amp; Choices</h2>
+    <ul>
+      <li>Revoke location permission at any time in your device settings.</li>
+      <li>Enable or disable notifications, and switch between metric and imperial units, in Settings.</li>
+      <li>View, edit, or delete individual properties and application records in the app.</li>
+      <li>Clear all data stored on your device at any time.</li>
+      <li>Permanently delete your account and all cloud backup data: Settings → Account &amp; Backup → Delete account. This removes your sign-in record and your cloud data and cannot be undone.</li>
+      <li>Request access to, correction of, or erasure of your data — in the app, or by emailing us (Section 9).</li>
+    </ul>
+
+    <h2>7. Data Storage &amp; Security</h2>
+    <p>Your properties and applications are stored locally on your device. If you enable cloud backup, a
+      copy is stored with our backup provider (Supabase). All network transfers use industry-standard
+      encryption (HTTPS/TLS), and weather data is cached briefly to improve performance.</p>
+
+    <h2>8. International Users</h2>
+    <p>Turf Tempo works worldwide and adapts units and date formats to your region. If you enable cloud
+      backup, your data may be processed or stored on servers located in a country other than your own.
+      Wherever you are, you can exercise your rights — including erasure — using the in-app account
+      deletion or by contacting us.</p>
+
+    <h2>9. Contact</h2>
+    <p>Questions about this policy or your data? Email
       <a href="mailto:turftempo@pm.me">turftempo@pm.me</a>.</p>
 
-    <footer>By using Turf Tempo, you acknowledge that you have read and understood this Privacy Policy.</footer>
+    <footer>By using Turf Tempo, you acknowledge that you have read and understood this Privacy Policy.
+      We may update it from time to time; the "Last Updated" date above reflects the latest version.</footer>
   </div>
 </body>
 </html>
