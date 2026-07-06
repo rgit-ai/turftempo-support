@@ -4,116 +4,173 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Turf Tempo — Support</title>
-  <meta name="description" content="Support and help for Turf Tempo, the Growing Degree Day tracker for timing PGR applications." />
+  <meta name="description" content="Support and help for Turf Tempo — honest, science-backed PGR timing with Growing Degree Days." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --green: #2f7d32;
-      --green-dark: #1f5a21;
-      --ink: #1c2a1d;
-      --muted: #5b6b5c;
-      --bg: #f6f8f4;
-      --card: #ffffff;
-      --border: #e2e8e0;
+    :root{
+      --ground:#0E1712; --ink:#15221B; --panel:#1E2D25; --panel-2:#26372D;
+      --lime:#A3E635; --lime-ink:#0E1712; --paper:#F0F5EC; --muted:#8FA396;
+      --line:rgba(240,245,236,.10);
+      --sans:"Hanken Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+      --display:"Space Grotesk",var(--sans);
     }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.6;
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--ground);color:var(--paper);font-family:var(--sans);line-height:1.62;-webkit-font-smoothing:antialiased}
+    a{color:var(--lime);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:3px}
+
+    header{
+      position:relative;overflow:hidden;text-align:center;
+      padding:64px 20px 56px;
+      background:radial-gradient(120% 80% at 50% -10%, #22382C 0%, var(--ink) 58%);
+      border-bottom:1px solid var(--line);
     }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 64px; }
-    header {
-      background: linear-gradient(160deg, var(--green) 0%, var(--green-dark) 100%);
-      color: #fff;
-      padding: 56px 20px 48px;
-      text-align: center;
+    .mark{
+      width:60px;height:60px;margin:0 auto 20px;border-radius:16px;
+      background:var(--lime);color:var(--lime-ink);
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 30px -10px rgba(163,230,53,.5);
     }
-    header h1 { margin: 0 0 6px; font-size: 32px; letter-spacing: -0.5px; }
-    header p { margin: 0; opacity: 0.92; font-size: 17px; }
-    .badge {
-      display: inline-block; margin-bottom: 18px; padding: 6px 14px;
-      background: rgba(255,255,255,0.15); border-radius: 999px;
-      font-size: 13px; font-weight: 600; letter-spacing: 0.4px; text-transform: uppercase;
+    .chip{
+      display:inline-block;margin-bottom:16px;padding:5px 13px;border-radius:999px;
+      background:rgba(163,230,53,.14);color:var(--lime);
+      font-family:var(--display);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
     }
-    section { margin-top: 40px; }
-    h2 { font-size: 22px; margin: 0 0 16px; color: var(--green-dark); }
-    .card {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 14px; padding: 22px 24px; margin-bottom: 16px;
+    header h1{margin:0 0 8px;font-family:var(--display);font-size:clamp(30px,6vw,40px);font-weight:700;letter-spacing:-.02em}
+    header p{margin:0;color:#C9D6CC;font-size:17px}
+
+    .wrap{max-width:720px;margin:0 auto;padding:0 20px 72px}
+    section{margin-top:44px}
+    h2{font-family:var(--display);font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+
+    .card{
+      display:flex;gap:16px;align-items:flex-start;
+      background:var(--panel);border:1px solid var(--line);border-radius:14px;
+      padding:20px 22px;margin-bottom:14px;
     }
-    .card h3 { margin: 0 0 6px; font-size: 17px; }
-    .card p { margin: 0; color: var(--muted); }
-    a { color: var(--green); }
-    .contact a { font-weight: 600; }
-    footer {
-      margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 14px; text-align: center;
+    .ico{flex:none;width:38px;height:38px;border-radius:10px;background:var(--panel-2);color:var(--lime);display:flex;align-items:center;justify-content:center}
+    .ico svg{width:20px;height:20px}
+    .card h3{margin:0 0 5px;font-size:16.5px;font-weight:600;letter-spacing:-.01em}
+    .card p{margin:0;color:var(--muted);font-size:15px}
+
+    .contact{
+      background:linear-gradient(135deg,var(--panel-2),var(--panel));
+      border-color:rgba(163,230,53,.22);
     }
+    .contact .ico{background:var(--lime);color:var(--lime-ink)}
+    .contact p{color:#C9D6CC}
+
+    footer{
+      margin-top:52px;padding-top:26px;border-top:1px solid var(--line);
+      color:var(--muted);font-size:14px;text-align:center;
+    }
+    footer .dot{opacity:.5;margin:0 8px}
   </style>
 </head>
 <body>
   <header>
-    <div class="badge">Turf Tempo</div>
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/>
+        <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/>
+        <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>
+      </svg>
+    </div>
+    <div class="chip">Turf Tempo 2.0</div>
     <h1>Support &amp; Help</h1>
-    <p>Precision PGR timing with Growing Degree Days</p>
+    <p>Honest, science-backed PGR timing with Growing Degree Days</p>
   </header>
 
-  <div class="wrap">
-    <section class="contact">
+  <main class="wrap">
+    <section>
       <h2>Contact us</h2>
-      <div class="card">
-        <h3>Email support</h3>
-        <p>Questions, bug reports, or feedback? Reach us at
-          <a href="mailto:turftempo@gmail.com">turftempo@gmail.com</a>.
-          We typically reply within a couple of business days.</p>
+      <div class="card contact">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+        <div>
+          <h3>Email support</h3>
+          <p>Questions, bug reports, or feedback? Reach us at <a href="mailto:turftempo@gmail.com">turftempo@gmail.com</a>. We typically reply within a couple of business days.</p>
+        </div>
       </div>
     </section>
 
     <section>
-      <h2>Frequently asked questions</h2>
+      <h2>Using Turf Tempo</h2>
 
       <div class="card">
-        <h3>How does Turf Tempo predict my next application date?</h3>
-        <p>It accumulates Growing Degree Days (GDD) day-by-day from your local
-          weather and the upcoming forecast, then estimates when you'll reach
-          your target GDD. It's an estimate based on forecast data — always
-          consider current field conditions.</p>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+        <div>
+          <h3>How does it predict my next application date?</h3>
+          <p>It adds up Growing Degree Days (GDD) day-by-day from your local weather and the upcoming forecast, then estimates when you'll reach your target. It's a forecast-based estimate — always confirm against current field conditions.</p>
+        </div>
       </div>
 
       <div class="card">
-        <h3>Can I track more than one property?</h3>
-        <p>Yes — up to 50. Each property has its own location, turf type, and GDD
-          settings. They're listed on the GDD Tracker home screen, grouped by
-          urgency, so anything due rises to the top.</p>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg></div>
+        <div>
+          <h3>What do the confidence labels on a target mean?</h3>
+          <p>They tell you how well-researched a number is — from <strong>Validated</strong> (direct research) down to <strong>Configurable</strong> (no model, calibrate carefully). Greens and fairway numbers are strongest; lawn-height numbers are extrapolated from golf-turf research.</p>
+        </div>
       </div>
 
       <div class="card">
-        <h3>Why isn't my GDD updating?</h3>
-        <p>Make sure the property has a location set and your device has an internet
-          connection, then pull down on the GDD Tracker to refresh.</p>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></div>
+        <div>
+          <h3>Why is my lawn's target shown as a range?</h3>
+          <p>PGR research was done on shorter golf turf. The direction (taller turf = longer interval) is validated, but the exact lawn number isn't — so Turf Tempo gives a range, starts you at the short end, and tightens it to your turf through calibration as you log how it responds.</p>
+        </div>
       </div>
 
       <div class="card">
-        <h3>I applied PGR early — what should I do?</h3>
-        <p>Open the property's Settings tab and tap "Reset GDD Tracking" so counting
-          restarts from today. Your application history is preserved.</p>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div>
+          <h3>Why can't I pick certain products for a home lawn?</h3>
+          <p>Some PGR labels prohibit residential-lawn use, and applying off-label is a federal violation. Turf Tempo flags those products with the reason and keeps them unselectable for that site. It's a labeling limit — not a judgment about the product.</p>
+        </div>
       </div>
 
       <div class="card">
-        <h3>Do you collect my data?</h3>
-        <p>Your properties, applications, and history are stored on your device. An
-          account is optional — needed only if you turn on cloud backup, which signs
-          you in with your email to back up and restore your data. Your location is
-          used only while you're using the app to fetch weather — never in the
-          background. See our <a href="privacy.html">Privacy Policy</a>.</p>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 4.8 7 3.5c-.29 1.3-1.14 2.63-2.29 3.56S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg></div>
+        <div>
+          <h3>Does the rate I enter change my schedule?</h3>
+          <p>No. Rate controls how deep the suppression is, not how long it lasts — duration is driven by temperature. The rate is stored for your records; always follow the product label for the correct rate.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg></div>
+        <div>
+          <h3>Why is GDD always shown in Celsius?</h3>
+          <p>Every product label and turf tool uses Celsius degree-days (trinexapac 200, Anuew 280), so a converted number would just look unfamiliar. The units toggle still switches temperatures and rates between metric and imperial.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Troubleshooting &amp; data</h2>
+
+      <div class="card">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></div>
+        <div>
+          <h3>My GDD isn't updating, or I applied PGR early</h3>
+          <p>Not updating? Make sure the property has a location and your device is online, then pull down on the GDD Tracker to refresh. Applied early? Open the property's Settings and tap <strong>Reset GDD Tracking</strong> to count fresh from today — your application history is preserved.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <div>
+          <h3>Do you collect my data?</h3>
+          <p>Your properties, applications, and history are stored on your device. An account is optional — needed only for cloud backup, which signs you in with a one-time email code to back up and restore. Your location is used only while you're using the app to fetch weather, never in the background. See our <a href="privacy.html">Privacy Policy</a>.</p>
+        </div>
       </div>
     </section>
 
     <footer>
-      &copy; 2026 Turf Tempo · <a href="mailto:turftempo@gmail.com">turftempo@gmail.com</a>
+      &copy; 2026 Turf Tempo <span class="dot">·</span> <a href="mailto:turftempo@gmail.com">turftempo@gmail.com</a> <span class="dot">·</span> <a href="privacy.html">Privacy</a>
     </footer>
-  </div>
+  </main>
 </body>
 </html>

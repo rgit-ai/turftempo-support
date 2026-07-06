@@ -5,38 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Turf Tempo — Privacy Policy</title>
   <meta name="description" content="Privacy Policy for the Turf Tempo app." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --green: #2f7d32; --green-dark: #1f5a21; --ink: #1c2a1d;
-      --muted: #5b6b5c; --bg: #f6f8f4; --border: #e2e8e0;
+    :root{
+      --ground:#0E1712; --ink:#15221B; --panel:#1E2D25;
+      --lime:#A3E635; --lime-ink:#0E1712; --paper:#F0F5EC; --muted:#8FA396;
+      --line:rgba(240,245,236,.10);
+      --sans:"Hanken Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+      --display:"Space Grotesk",var(--sans);
     }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: var(--ink); background: var(--bg); line-height: 1.65;
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--ground);color:var(--paper);font-family:var(--sans);line-height:1.68;-webkit-font-smoothing:antialiased}
+    a{color:var(--lime);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:3px}
+
+    header{
+      text-align:center;padding:52px 20px 40px;
+      background:radial-gradient(120% 90% at 50% -20%, #22382C 0%, var(--ink) 60%);
+      border-bottom:1px solid var(--line);
     }
-    header {
-      background: linear-gradient(160deg, var(--green) 0%, var(--green-dark) 100%);
-      color: #fff; padding: 48px 20px; text-align: center;
+    .chip{
+      display:inline-block;margin-bottom:14px;padding:5px 13px;border-radius:999px;
+      background:rgba(163,230,53,.14);color:var(--lime);
+      font-family:var(--display);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
     }
-    header h1 { margin: 0; font-size: 28px; }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 8px 20px 64px; }
-    .meta { color: var(--muted); font-style: italic; text-align: center; margin: 24px 0 8px; }
-    h2 { color: var(--green-dark); font-size: 20px; margin: 32px 0 10px; }
-    h3 { color: var(--ink); font-size: 16px; margin: 18px 0 6px; }
-    p, li { color: var(--ink); }
-    a { color: var(--green); }
-    .back { display: inline-block; margin-top: 8px; }
-    footer {
-      margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 14px; text-align: center;
+    header h1{margin:0;font-family:var(--display);font-size:clamp(26px,5vw,34px);font-weight:700;letter-spacing:-.02em}
+
+    .wrap{max-width:720px;margin:0 auto;padding:8px 22px 72px}
+    .meta{color:var(--muted);text-align:center;margin:26px 0 10px;font-size:14px}
+    .back{display:inline-block;margin-bottom:8px;font-family:var(--display);font-size:14px;font-weight:600}
+
+    h2{font-family:var(--display);color:var(--lime);font-size:19px;font-weight:600;letter-spacing:-.01em;margin:38px 0 10px;padding-top:22px;border-top:1px solid var(--line)}
+    h2:first-of-type{border-top:0;padding-top:0}
+    h3{color:var(--paper);font-size:15.5px;font-weight:600;margin:20px 0 6px}
+    p,li{color:#DCE6DD;font-size:15.5px}
+    ul{padding-left:20px;margin:8px 0}
+    li{margin-bottom:6px}
+    li::marker{color:var(--lime)}
+    strong{color:var(--paper)}
+
+    footer{
+      margin-top:44px;padding-top:24px;border-top:1px solid var(--line);
+      color:var(--muted);font-size:14px;text-align:center;
     }
   </style>
 </head>
 <body>
-  <header><h1>Privacy Policy</h1></header>
+  <header>
+    <div class="chip">Turf Tempo</div>
+    <h1>Privacy Policy</h1>
+  </header>
   <div class="wrap">
-    <p class="meta">Effective Date: June 13, 2026 · Last Updated: June 16, 2026</p>
+    <p class="meta">Effective Date: June 13, 2026 · Last Updated: July 6, 2026</p>
     <a class="back" href="index.html">&larr; Back to Support</a>
 
     <h2>1. Overview</h2>
@@ -57,6 +80,10 @@
       <li>Property names, turf type, base temperature, and reapplication target.</li>
       <li>PGR application records you log, including product, rate, date, and any notes.</li>
       <li>Your display preferences (units, notifications, location setting).</li>
+    </ul>
+    <h3>Technical</h3>
+    <ul>
+      <li>A randomly generated device identifier, stored on your device and used only to rate-limit weather requests fairly (so people on a shared network aren't blocked). It is not linked to your identity and is never used to track you across apps or companies.</li>
     </ul>
     <h3>Account Information (only with cloud backup)</h3>
     <ul>
@@ -83,7 +110,7 @@
     <p>We share only what's needed for the app to function, and never with advertisers or data brokers:</p>
     <ul>
       <li><strong>MET Norway (api.met.no)</strong> — receives your coordinates to return weather and forecast data. Weather data is provided by MET Norway.</li>
-      <li><strong>Visual Crossing</strong> — receives a property's coordinates and a past date range to return historical weather, only when you record an application dated in the past.</li>
+      <li><strong>Visual Crossing</strong> — receives a property's coordinates to return the rain-chance for the Spray Outlook, and (only when you record an application dated in the past) a past date range for historical weather.</li>
       <li><strong>Your device's built-in geocoder</strong> (Apple on iOS, Google on Android) — used on-device to turn a place name or address into coordinates.</li>
       <li><strong>Supabase</strong> — hosts authentication and cloud backup; receives your email and backup data only if you enable backup.</li>
     </ul>
