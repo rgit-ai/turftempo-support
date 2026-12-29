@@ -59,7 +59,7 @@
     <h1>Privacy Policy</h1>
   </header>
   <div class="wrap">
-    <p class="meta">Effective Date: June 13, 2026 · Last Updated: July 6, 2026</p>
+    <p class="meta">Effective Date: June 13, 2026 · Last Updated: December 29, 2026</p>
     <a class="back" href="index.html">&larr; Back to Support</a>
 
     <h2>1. Overview</h2>
@@ -83,7 +83,7 @@
     </ul>
     <h3>Technical</h3>
     <ul>
-      <li>A randomly generated device identifier, stored on your device and used only to rate-limit weather requests fairly (so people on a shared network aren't blocked). It is not linked to your identity and is never used to track you across apps or companies.</li>
+      <li>A randomly generated identifier, stored on your device and sent with some weather requests, used only to limit how many each device can make. It is not linked to your name, email, or cloud backup, and is never used to track you across apps or companies. Deleting the app removes it from your device.</li>
     </ul>
     <h3>Account Information (only with cloud backup)</h3>
     <ul>
@@ -110,9 +110,9 @@
     <p>We share only what's needed for the app to function, and never with advertisers or data brokers:</p>
     <ul>
       <li><strong>MET Norway (api.met.no)</strong> — receives your coordinates to return weather and forecast data. Weather data is provided by MET Norway.</li>
-      <li><strong>Visual Crossing</strong> — receives a property's coordinates to return the rain-chance for the Spray Outlook, and (only when you record an application dated in the past) a past date range for historical weather.</li>
-      <li><strong>Your device's built-in geocoder</strong> (Apple on iOS, Google on Android) — used on-device to turn a place name or address into coordinates.</li>
-      <li><strong>Supabase</strong> — hosts authentication and cloud backup; receives your email and backup data only if you enable backup.</li>
+      <li><strong>Visual Crossing</strong> — receives a property's approximate coordinates (rounded to about 1 km) to return the rain chance for the Spray Outlook. When you record an application dated in the past, it also receives the property's coordinates and a past date range to return historical weather.</li>
+      <li><strong>Your device's map service</strong> (Apple on iOS, Google on Android) — receives the address, town, or postcode you search for, or your coordinates, to match a place with its location. To rank nearby results first, a search can include your approximate area.</li>
+      <li><strong>Supabase</strong> — runs our servers. Requests to Visual Crossing pass through it with the coordinates and random identifier described above, whether or not you use cloud backup. It keeps a daily count of requests for each identifier, and briefly reuses rain-chance forecasts by approximate location. It receives your email and backup data only if you enable backup.</li>
     </ul>
 
     <h2>6. Your Rights &amp; Choices</h2>
